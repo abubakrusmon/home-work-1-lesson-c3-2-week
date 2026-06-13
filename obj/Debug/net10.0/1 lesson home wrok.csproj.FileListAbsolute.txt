@@ -1,0 +1,14 @@
+C:\Users\Asus\Desktop\1 lesson home wrok\bin\Debug\net10.0\1 lesson home wrok.exe
+C:\Users\Asus\Desktop\1 lesson home wrok\bin\Debug\net10.0\1 lesson home wrok.deps.json
+C:\Users\Asus\Desktop\1 lesson home wrok\bin\Debug\net10.0\1 lesson home wrok.runtimeconfig.json
+C:\Users\Asus\Desktop\1 lesson home wrok\bin\Debug\net10.0\1 lesson home wrok.dll
+C:\Users\Asus\Desktop\1 lesson home wrok\bin\Debug\net10.0\1 lesson home wrok.pdb
+C:\Users\Asus\Desktop\1 lesson home wrok\obj\Debug\net10.0\1 lesson home wrok.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\1 lesson home wrok\obj\Debug\net10.0\1 lesson home wrok.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\1 lesson home wrok\obj\Debug\net10.0\1 lesson home wrok.AssemblyInfo.cs
+C:\Users\Asus\Desktop\1 lesson home wrok\obj\Debug\net10.0\1 lesson home wrok.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\1 lesson home wrok\obj\Debug\net10.0\1 lesson home wrok.dll
+C:\Users\Asus\Desktop\1 lesson home wrok\obj\Debug\net10.0\refint\1 lesson home wrok.dll
+C:\Users\Asus\Desktop\1 lesson home wrok\obj\Debug\net10.0\1 lesson home wrok.pdb
+C:\Users\Asus\Desktop\1 lesson home wrok\obj\Debug\net10.0\1 lesson home wrok.genruntimeconfig.cache
+C:\Users\Asus\Desktop\1 lesson home wrok\obj\Debug\net10.0\ref\1 lesson home wrok.dll
